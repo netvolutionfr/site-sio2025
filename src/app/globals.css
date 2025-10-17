@@ -1,8 +1,12 @@
 @import "tailwindcss";
+@tailwind utilities;
+
+html:focus-within { scroll-behavior: smooth; }
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+    --brand: #0ea5e9;
+    --background: #ffffff;
+    --foreground: #171717;
 }
 
 @theme inline {
